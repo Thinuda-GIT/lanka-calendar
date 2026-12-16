@@ -1,0 +1,3 @@
+-r scripts/requirements.txt
+-e ./python[dev]
+icalendar>=6

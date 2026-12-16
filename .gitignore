@@ -1,0 +1,30 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage/
+node_modules/
+dist/
+_site/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# AI assistant and editor local files (never commit these)
+.claude/
+CLAUDE.local.md
+.cursor/
+.aider*
+.continue/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
