@@ -1,0 +1,43 @@
+{
+  "name": "lanka-calendar",
+  "version": "0.1.0",
+  "description": "Sri Lankan public, bank, mercantile and Poya holidays from official sources. Zero dependencies, works offline.",
+  "keywords": [
+    "sri-lanka",
+    "holidays",
+    "poya",
+    "public-holidays",
+    "calendar",
+    "working-days"
+  ],
+  "license": "MIT",
+  "author": "Thinuda-GIT",
+  "homepage": "https://github.com/Thinuda-GIT/lanka-calendar#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Thinuda-GIT/lanka-calendar.git",
+    "directory": "js"
+  },
+  "bugs": "https://github.com/Thinuda-GIT/lanka-calendar/issues",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./data.json": "./data.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "data.json"
+  ],
+  "engines": {
+    "node": ">=18.20"
+  },
+  "scripts": {
+    "test": "node --test --experimental-test-coverage --test-coverage-lines=100 --test-coverage-functions=100 --test-coverage-include=index.js"
+  }
+}
