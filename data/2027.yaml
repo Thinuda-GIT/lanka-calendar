@@ -1,0 +1,164 @@
+# Sri Lanka holidays for 2027.
+# Copied from the Central Bank of Sri Lanka list (English, Sinhala and Tamil pages),
+# which follows Gazette Extraordinary No. 2493/05.
+year: 2027
+status: official
+checked_on: 2026-12-16
+sources:
+  - title: "Central Bank of Sri Lanka: Bank Holidays for 2027"
+    url: https://www.cbsl.gov.lk/en/node/20573
+  - title: "Central Bank of Sri Lanka: Bank Holidays for 2027 (Sinhala)"
+    url: https://www.cbsl.gov.lk/si/node/20573
+  - title: "Central Bank of Sri Lanka: Bank Holidays for 2027 (Tamil)"
+    url: https://www.cbsl.gov.lk/ta/node/20573
+holidays:
+  - date: 2027-01-15
+    name_en: "Tamil Thai Pongal Day"
+    name_si: "දෙමළ තෛපොංගල් දිනය"
+    name_ta: "தமிழ் தைப்பொங்கல் தினம்"
+    types: [public, bank, mercantile]
+    poya: false
+  - date: 2027-01-22
+    name_en: "Duruthu Full Moon Poya Day"
+    name_si: "දුරුතු පුර පසළොස්වක පෝය දිනය"
+    name_ta: "துருத்து முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2027-02-04
+    name_en: "Independence Day"
+    name_si: "නිදහස් සමරු දිනය"
+    name_ta: "சுதந்திர தினம்"
+    types: [public, bank, mercantile]
+    poya: false
+  - date: 2027-02-20
+    name_en: "Navam Full Moon Poya Day"
+    name_si: "නවම් පුර පසළොස්වක පෝය දිනය"
+    name_ta: "நவம் முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2027-03-06
+    name_en: "Mahasivarathri Day"
+    name_si: "මහා ශිවරාත්‍රී දිනය"
+    name_ta: "மகா சிவராத்திரி தினம்"
+    types: [public, bank]
+    poya: false
+  - date: 2027-03-10
+    name_en: "Eid-Ul-Fitr (Ramazan Festival Day)"
+    name_si: "ඊදුල්-ෆීතර් (රාමසාන් දිනය)"
+    name_ta: "ஈதுல் பித்ர் (ரமழான் பெருநாள் தினம்)"
+    types: [public, bank]
+    poya: false
+  - date: 2027-03-22
+    name_en: "Medin Full Moon Poya Day"
+    name_si: "මැදින් පුර පසළොස්වක පෝය දිනය"
+    name_ta: "மெதின் முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2027-03-26
+    name_en: "Good Friday"
+    name_si: "මහ සිකුරාදා දිනය"
+    name_ta: "பெரிய வெள்ளி"
+    types: [public, bank]
+    poya: false
+  - date: 2027-04-13
+    name_en: "Day prior to Sinhala & Tamil New Year Day"
+    name_si: "සිංහල හා දෙමළ අලුත් අවුරුදු දිනට පෙර දිනය"
+    name_ta: "சிங்கள, தமிழ் புத்தாண்டு தினத்திற்கு முந்திய தினம்"
+    types: [public, bank, mercantile]
+    poya: false
+  - date: 2027-04-14
+    name_en: "Sinhala & Tamil New Year Day"
+    name_si: "සිංහල හා දෙමළ අලුත් අවුරුදු දිනය"
+    name_ta: "சிங்கள, தமிழ் புத்தாண்டு"
+    types: [public, bank, mercantile]
+    poya: false
+  - date: 2027-04-20
+    name_en: "Bak Full Moon Poya Day"
+    name_si: "බක් පුර පසළොස්වක පෝය දිනය"
+    name_ta: "பக் முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2027-05-01
+    name_en: "May Day (International Workers' Day)"
+    name_si: "ලෝක කම්කරු දිනය"
+    name_ta: "மே தினம் (சர்வதேச தொழிலாளர்கள் தினம்)"
+    types: [public, bank, mercantile]
+    poya: false
+  - date: 2027-05-17
+    name_en: "Eid-Ul-Allha (Hadji Festival Day)"
+    name_si: "ඊදුල් අල්හා (හජ්ජි උත්සව දිනය)"
+    name_ta: "ஈதுல் அழ்ஹா (ஹஜ் பெருநாள் தினம்)"
+    types: [public, bank]
+    poya: false
+  - date: 2027-05-19
+    name_en: "Vesak Full Moon Poya Day"
+    name_si: "වෙසක් පුර පසළොස්වක පෝය දිනය"
+    name_ta: "வெசாக் முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2027-05-20
+    name_en: "Day following Vesak Full Moon Poya Day"
+    name_si: "වෙසක් පුර පසළොස්වක පෝය දිනයට පසු දිනය"
+    name_ta: "வெசாக் முழு நோன்மதி தினத்திற்கு அடுத்த நாள்"
+    types: [public, bank, mercantile]
+    poya: false
+  - date: 2027-06-18
+    name_en: "Poson Full Moon Poya Day"
+    name_si: "පොසොන් පුර පසළොස්වක පෝය දිනය"
+    name_ta: "பொசொன் முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2027-07-18
+    name_en: "Esala Full Moon Poya Day"
+    name_si: "ඇසළ පුර පසළොස්වක පෝය දිනය"
+    name_ta: "எசல முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2027-08-15
+    name_en: "Milad-Un-Nabi (Holy Prophet's Birthday)"
+    name_si: "මිලා-දුන් නබි (නබි නායකතුමාගේ උපන්දිනය)"
+    name_ta: "மீலா துன் நபி (நபிகள் நாயகம் பிறந்த தினம்)"
+    types: [public, bank, mercantile]
+    poya: false
+  - date: 2027-08-16
+    name_en: "Nikini Full Moon Poya Day"
+    name_si: "නිකිණි පුර පසළොස්වක පෝය දිනය"
+    name_ta: "நிக்கினி முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2027-09-15
+    name_en: "Binara Full Moon Poya Day"
+    name_si: "බිනර පුර පසළොස්වක පෝය දිනය"
+    name_ta: "பினர முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2027-10-15
+    name_en: "Vap Full Moon Poya Day"
+    name_si: "වප් පුර පසළොස්වක පෝය දිනය"
+    name_ta: "வப் முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2027-10-28
+    name_en: "Deepawali Festival Day"
+    name_si: "දීපවාලී උත්සව දිනය"
+    name_ta: "தீபாவளித் திருநாள் தினம்"
+    types: [public, bank]
+    poya: false
+  - date: 2027-11-13
+    name_en: "Ill Full Moon Poya Day"
+    name_si: "ඉල් පුර පසළොස්වක පෝය දිනය"
+    name_ta: "இல் முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2027-12-13
+    name_en: "Unduwap Full Moon Poya Day"
+    name_si: "උඳුවප් පුර පසළොස්වක පෝය දිනය"
+    name_ta: "உந்துவப் முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2027-12-25
+    name_en: "Christmas Day"
+    name_si: "නත්තල් දිනය"
+    name_ta: "நத்தார் பண்டிகைத் தினம்"
+    types: [public, bank, mercantile]
+    poya: false

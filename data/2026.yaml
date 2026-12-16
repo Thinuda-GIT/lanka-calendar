@@ -1,0 +1,183 @@
+# Sri Lanka holidays for 2026.
+# Copied from the Central Bank of Sri Lanka list (English, Sinhala and Tamil pages),
+# which follows the government gazette. See the notes on 2 May and 31 May.
+year: 2026
+status: official
+checked_on: 2026-12-16
+sources:
+  - title: "Central Bank of Sri Lanka: Bank Holidays for 2026"
+    url: https://www.cbsl.gov.lk/en/node/19362
+  - title: "Central Bank of Sri Lanka: Bank Holidays for 2026 (Sinhala)"
+    url: https://www.cbsl.gov.lk/si/node/19362
+  - title: "Central Bank of Sri Lanka: Bank Holidays for 2026 (Tamil)"
+    url: https://www.cbsl.gov.lk/ta/node/19362
+  - title: "Gazette Extraordinary No. 2438/22: public and bank holidays for 2026"
+    url: https://documents.gov.lk/view/extra-gazettes/2025/5/2438-22_E.pdf
+  - title: "Gazette Extraordinary No. 2485/14: change to the holiday following Vesak 2026"
+    url: https://documents.gov.lk/view/egz/2026/4/2485-14_E.pdf
+holidays:
+  - date: 2026-01-03
+    name_en: "Duruthu Full Moon Poya Day"
+    name_si: "දුරුතු පුර පසළොස්වක පෝය දිනය"
+    name_ta: "துருத்து முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2026-01-15
+    name_en: "Tamil Thai Pongal Day"
+    name_si: "දෙමළ තෛපොංගල් දිනය"
+    name_ta: "தமிழ் தைப்பொங்கல் தினம்"
+    types: [public, bank, mercantile]
+    poya: false
+  - date: 2026-02-01
+    name_en: "Navam Full Moon Poya Day"
+    name_si: "නවම් පුර පසළොස්වක පෝය දිනය"
+    name_ta: "நவம் முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2026-02-04
+    name_en: "Independence Day"
+    name_si: "නිදහස් සමරු දිනය"
+    name_ta: "சுதந்திர தினம்"
+    types: [public, bank, mercantile]
+    poya: false
+  - date: 2026-02-15
+    name_en: "Mahasivarathri Day"
+    name_si: "මහා ශිවරාත්‍රී දිනය"
+    name_ta: "மகா சிவராத்திரி தினம்"
+    types: [public, bank]
+    poya: false
+  - date: 2026-03-02
+    name_en: "Medin Full Moon Poya Day"
+    name_si: "මැදින් පුර පසළොස්වක පෝය දිනය"
+    name_ta: "மெதின் முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2026-03-21
+    name_en: "Id-Ul-Fitre (Ramazan Festival Day)"
+    name_si: "ඊදුල්-ෆීතර් (රාමසාන් දිනය)"
+    name_ta: "ஈதுல் பித்ர் (ரமழான் பெருநாள் தினம்)"
+    types: [public, bank]
+    poya: false
+  - date: 2026-04-01
+    name_en: "Bak Full Moon Poya Day"
+    name_si: "බක් පුර පසළොස්වක පෝය දිනය"
+    name_ta: "பக் முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2026-04-03
+    name_en: "Good Friday"
+    name_si: "මහ සිකුරාදා දිනය"
+    name_ta: "பெரிய வெள்ளி"
+    types: [public, bank]
+    poya: false
+  - date: 2026-04-13
+    name_en: "Day prior to Sinhala & Tamil New Year Day"
+    name_si: "සිංහල හා දෙමළ අලුත් අවුරුදු දිනට පෙර දිනය"
+    name_ta: "சிங்கள, தமிழ் புத்தாண்டு தினத்திற்கு முந்திய தினம்"
+    types: [public, bank, mercantile]
+    poya: false
+  - date: 2026-04-14
+    name_en: "Sinhala & Tamil New Year Day"
+    name_si: "සිංහල හා දෙමළ අලුත් අවුරුදු දිනය"
+    name_ta: "சிங்கள, தமிழ் புத்தாண்டு"
+    types: [public, bank, mercantile]
+    poya: false
+  - date: 2026-05-01
+    name_en: "Vesak Full Moon Poya Day"
+    name_si: "වෙසක් පුර පසළොස්වක පෝය දිනය"
+    name_ta: "வெசாக் முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2026-05-01
+    name_en: "May Day (International Workers' Day)"
+    name_si: "ලෝක කම්කරු දිනය"
+    name_ta: "மே தினம் (சர்வதேச தொழிலாளர்கள் தினம்)"
+    types: [public, bank, mercantile]
+    poya: false
+  - date: 2026-05-02
+    name_en: "Day following Vesak Full Moon Poya Day"
+    name_si: "වෙසක් පුර පසළොස්වක පෝය දිනයට පසු දිනය"
+    name_ta: "வெசாக் முழு நோன்மதி தினத்திற்கு அடுத்த நாள்"
+    types: [bank, mercantile]
+    poya: false
+    notes: "The Central Bank list shows this day as a public, bank and mercantile holiday. On 21 April 2026 the Ministry of Public Administration moved the public holiday to 31 May, so it is listed here as a bank and mercantile holiday only."
+  - date: 2026-05-28
+    name_en: "Id-Ul-Allah (Hadji Festival Day)"
+    name_si: "ඊදුල් අල්හා (හජ්ජි උත්සව දිනය)"
+    name_ta: "ஈதுல் அழ்ஹா (ஹஜ் பெருநாள் தினம்)"
+    types: [public, bank]
+    poya: false
+  - date: 2026-05-30
+    name_en: "Adhi Poson Full Moon Poya Day"
+    name_si: "අධි පොසොන් පුර පසළොස්වක පෝය දිනය"
+    name_ta: "அதி பொசொன் முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+    notes: "The Central Bank's Sinhala page names this day 'Poson'; the English and Tamil pages name it 'Adhi Poson', which is used here."
+  - date: 2026-05-31
+    name_en: "Day following Vesak Full Moon Poya Day"
+    name_si: "වෙසක් පුර පසළොස්වක පෝය දිනයට පසු දිනය"
+    name_ta: "வெசாக் முழு நோன்மதி தினத்திற்கு அடுத்த நாள்"
+    types: [public]
+    poya: false
+    notes: "Declared a public holiday on 21 April 2026 under section 10(1)(b) of the Holidays Act No. 29 of 1971, replacing the public holiday on 2 May. The State Vesak Festival was held on 30 May."
+  - date: 2026-06-29
+    name_en: "Poson Full Moon Poya Day"
+    name_si: "පොසොන් පුර පසළොස්වක පෝය දිනය"
+    name_ta: "பொசொன் முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2026-07-29
+    name_en: "Esala Full Moon Poya Day"
+    name_si: "ඇසළ පුර පසළොස්වක පෝය දිනය"
+    name_ta: "எசல முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2026-08-26
+    name_en: "Milad-Un-Nabi (Holy Prophet's Birthday)"
+    name_si: "මිලා-දුන් නබි (නබි නායකතුමාගේ උපන්දිනය)"
+    name_ta: "மீலா துன் நபி (நபிகள் நாயகம் பிறந்த தினம்)"
+    types: [public, bank, mercantile]
+    poya: false
+  - date: 2026-08-27
+    name_en: "Nikini Full Moon Poya Day"
+    name_si: "නිකිණි පුර පසළොස්වක පෝය දිනය"
+    name_ta: "நிக்கினி முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2026-09-26
+    name_en: "Binara Full Moon Poya Day"
+    name_si: "බිනර පුර පසළොස්වක පෝය දිනය"
+    name_ta: "பினர முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2026-10-25
+    name_en: "Vap Full Moon Poya Day"
+    name_si: "වප් පුර පසළොස්වක පෝය දිනය"
+    name_ta: "வப் முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2026-11-08
+    name_en: "Deepawali Festival Day"
+    name_si: "දීපවාලී උත්සව දිනය"
+    name_ta: "தீபாவளித் திருநாள் தினம்"
+    types: [public, bank]
+    poya: false
+  - date: 2026-11-24
+    name_en: "Ill Full Moon Poya Day"
+    name_si: "ඉල් පුර පසළොස්වක පෝය දිනය"
+    name_ta: "இல் முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2026-12-23
+    name_en: "Unduwap Full Moon Poya Day"
+    name_si: "උඳුවප් පුර පසළොස්වක පෝය දිනය"
+    name_ta: "உந்துவப் முழு நோன்மதி தினம்"
+    types: [public, bank]
+    poya: true
+  - date: 2026-12-25
+    name_en: "Christmas Day"
+    name_si: "නත්තල් දිනය"
+    name_ta: "நத்தார் பண்டிகைத் தினம்"
+    types: [public, bank, mercantile]
+    poya: false
