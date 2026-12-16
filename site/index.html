@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sri Lanka holidays: public, bank, mercantile and Poya days</title>
+    <meta
+      name="description"
+      content="Sri Lankan public, bank, mercantile and Poya holidays from official sources, in English, Sinhala and Tamil. Free JSON, CSV and calendar feeds."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1 data-i18n="title">Sri Lanka holidays</h1>
+      <p data-i18n="tagline">Public, bank, mercantile and Poya holidays from official sources.</p>
+      <div class="controls">
+        <label>
+          <span data-i18n="year">Year</span>
+          <select id="year"></select>
+        </label>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">English</button>
+          <button type="button" data-lang="si" aria-pressed="false">සිංහල</button>
+          <button type="button" data-lang="ta" aria-pressed="false">தமிழ்</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <p id="status" class="notice" hidden></p>
+      <p id="next" class="next"></p>
+
+      <section class="subscribe">
+        <h2 data-i18n="subscribe">Add to your calendar</h2>
+        <p data-i18n="subscribeHelp">Subscribe once and new years appear automatically.</p>
+        <div class="buttons">
+          <a id="google" target="_blank" rel="noopener">Google Calendar</a>
+          <a id="apple">Apple Calendar</a>
+          <a id="outlook" target="_blank" rel="noopener">Outlook</a>
+          <a id="ics" download>.ics</a>
+          <a id="csv" download>CSV</a>
+          <a id="json">JSON</a>
+        </div>
+      </section>
+
+      <table>
+        <thead>
+          <tr>
+            <th data-i18n="date">Date</th>
+            <th data-i18n="holiday">Holiday</th>
+            <th data-i18n="public" title="Public holiday">Public</th>
+            <th data-i18n="bank" title="Bank holiday">Bank</th>
+            <th data-i18n="mercantile" title="Mercantile holiday">Mercantile</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+
+      <section>
+        <h2 data-i18n="sources">Sources</h2>
+        <ul id="sources"></ul>
+        <p class="small" data-i18n="disclaimer">
+          Always check the official gazette for legal purposes. Found a mistake? Please open an issue.
+        </p>
+      </section>
+
+      <section>
+        <h2 data-i18n="developers">For developers</h2>
+        <pre><code>pip install lanka-calendar
+npm install lanka-calendar</code></pre>
+        <p class="small">
+          <a href="https://github.com/Thinuda-GIT/lanka-calendar">GitHub</a> ·
+          <a href="api/v1/years.json">API</a> · MIT license
+        </p>
+      </section>
+    </main>
+    <script src="app.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,117 @@
+:root {
+  color-scheme: light dark;
+  --bg: #fbfaf7;
+  --fg: #1d1d1f;
+  --muted: #6b6b70;
+  --line: #e4e2dc;
+  --accent: #8a1c1c;
+  --poya: #f6ecd2;
+  font-family: system-ui, "Noto Sans Sinhala", "Noto Sans Tamil", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141416;
+    --fg: #ededf0;
+    --muted: #a0a0a8;
+    --line: #2c2c31;
+    --accent: #f08a7a;
+    --poya: #2f2a1c;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0 auto;
+  max-width: 860px;
+  padding: 24px 16px 64px;
+  background: var(--bg);
+  color: var(--fg);
+  line-height: 1.5;
+}
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+h2 {
+  font-size: 1.15rem;
+  margin-top: 2rem;
+}
+a {
+  color: var(--accent);
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+select,
+button,
+.buttons a {
+  font: inherit;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--fg);
+  text-decoration: none;
+  cursor: pointer;
+}
+button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--bg);
+  border-color: var(--accent);
+}
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.notice {
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: var(--poya);
+}
+.next {
+  font-size: 1.1rem;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 24px;
+}
+th,
+td {
+  text-align: left;
+  padding: 8px 6px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+th:nth-child(n + 3),
+td:nth-child(n + 3) {
+  text-align: center;
+  width: 4.5rem;
+}
+tr.poya td {
+  background: var(--poya);
+}
+td.date {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+tr.past {
+  opacity: 0.55;
+}
+.small {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+pre {
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow-x: auto;
+}
