@@ -35,9 +35,10 @@
     "data.json"
   ],
   "engines": {
-    "node": ">=18.20"
+    "node": ">=20"
   },
   "scripts": {
-    "test": "node --test --experimental-test-coverage --test-coverage-lines=100 --test-coverage-functions=100 --test-coverage-include=index.js"
+    "test": "node --test",
+    "coverage": "node --test --experimental-test-coverage --test-coverage-lines=100 --test-coverage-functions=100 --test-coverage-include=index.js"
   }
 }

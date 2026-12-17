@@ -14,7 +14,7 @@ import json as _json
 from dataclasses import dataclass
 from functools import cache, lru_cache
 from importlib import resources
-from typing import Any, Literal, Union
+from typing import Any, Literal
 
 __all__ = [
     "Holiday",
@@ -34,7 +34,7 @@ __all__ = [
 __version__ = "0.1.0"
 
 Kind = Literal["public", "bank", "mercantile"]
-DateLike = Union[_dt.date, str]
+DateLike = _dt.date | str
 _KINDS = ("public", "bank", "mercantile")
 
 

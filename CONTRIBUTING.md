@@ -4,7 +4,7 @@ Thank you for helping keep Sri Lanka's holiday data correct!
 
 ## Set up
 
-You need Python 3.9+ and Node.js 18.20+.
+You need Python 3.10+ and Node.js 20+ (22+ to run `npm run coverage`).
 
 ```sh
 git clone https://github.com/Thinuda-GIT/lanka-calendar.git
